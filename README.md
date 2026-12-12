@@ -4,17 +4,17 @@
 
 ## 安装
 
-需要 DSH 的 **Web profile**（本插件是纯客户端插件，没有 host 侧服务）。已在 `0.2.2-rc.5` 上验证。
+需要 DSH 的 Web 侧 profile（本插件是纯客户端插件，没有 host 侧服务）。已在 `0.2.2-rc.5` 上验证，本机 Web GUI 使用的是 `desktop` profile。
 
 ```sh
 # 从 npm（发布后）
-dsh plugin --profile web add dsh-diff-workbench
+dsh plugin --profile desktop add dsh-diff-workbench
 
 # 或直接从 GitHub 源码安装
-dsh plugin --profile web add github:<owner>/dsh-diff-workbench
+dsh plugin --profile desktop add github:<owner>/dsh-diff-workbench
 ```
 
-装好后刷新页面。卸载：`dsh plugin --profile web remove dsh-diff-workbench`。
+把 `desktop` 换成你正在使用的 profile 即可。装好后刷新页面。卸载：`dsh plugin --profile desktop remove dsh-diff-workbench`。
 
 ## 打开方式
 
