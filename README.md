@@ -59,7 +59,7 @@ src/80-apply.js      注册 tab 类型 / 槽位 / 文案
 src/99-tail.js       module.exports
 ```
 
-构建：`node scripts/build.mjs`（拼接 + 语法校验 → `lib/client.js`）。
+构建：`node scripts/build.mjs`（拼接 + 语法校验 → `lib/client.js`）；逻辑自测：`node .probe/test-logic.mjs`。CI 会重建并检查 `lib/client.js` 是否与源码同步。
 
 ## 已知边界
 
