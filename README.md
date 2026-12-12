@@ -7,7 +7,7 @@
 需要 DSH 的 Web 侧 profile（本插件是纯客户端插件，没有 host 侧服务）。已在 `0.2.2-rc.5` 上验证，本机 Web GUI 使用的是 `desktop` profile。
 
 ```sh
-# 从 npm（发布后）
+# 从 npm（0.1.0 起可用）
 dsh plugin --profile desktop add dsh-diff-workbench
 
 # 或直接从 GitHub 源码安装
