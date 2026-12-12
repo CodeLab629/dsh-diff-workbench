@@ -4,6 +4,7 @@
   "description": "Code change workbench for the DSH Web right sidebar: every round of a conversation that touched code becomes a history entry, and each entry opens a git-style +/- diff with red/green line backgrounds, dual old/new line numbers, syntax colouring for C/C++/Qt and Python, a changes-only / whole-file toggle and per-change paging.",
   "type": "module",
   "main": "lib/index.js",
+  "repository": "github:MRB629/dsh-diff-workbench",
   "icon": "icon.svg",
   "exports": {
     ".": {
