@@ -11,7 +11,7 @@
 dsh plugin --profile desktop add dsh-diff-workbench
 
 # 或直接从 GitHub 源码安装
-dsh plugin --profile desktop add github:MRB629/dsh-diff-workbench
+dsh plugin --profile desktop add github:CodeLab629/dsh-diff-workbench
 ```
 
 把 `desktop` 换成你正在使用的 profile 即可。装好后刷新页面。卸载：`dsh plugin --profile desktop remove dsh-diff-workbench`。
