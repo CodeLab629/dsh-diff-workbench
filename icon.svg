@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Code change workbench">
+  <defs>
+    <linearGradient id="dshDiffGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3FCF6"/>
+      <stop offset="1" stop-color="#DCF2E4"/>
+    </linearGradient>
+    <linearGradient id="dshDiffRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6F5"/>
+      <stop offset="1" stop-color="#FBDFDD"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#FFFFFF" stroke="#E4E7EB" stroke-width="2"/>
+  <rect x="12" y="13" width="40" height="17" rx="4" fill="url(#dshDiffRed)" stroke="#F3A5A1" stroke-width="1.6"/>
+  <rect x="12" y="34" width="40" height="17" rx="4" fill="url(#dshDiffGreen)" stroke="#7FD0A2" stroke-width="1.6"/>
+  <rect x="17" y="15.9" width="20" height="3.2" rx="1.6" fill="#E1554D"/>
+  <rect x="17" y="20.1" width="15" height="3.2" rx="1.6" fill="#E1554D"/>
+  <rect x="17" y="24.3" width="11" height="3.2" rx="1.6" fill="#E1554D"/>
+  <rect x="17" y="36.9" width="20" height="3.2" rx="1.6" fill="#38AD6D"/>
+  <rect x="17" y="41.1" width="15" height="3.2" rx="1.6" fill="#38AD6D"/>
+  <rect x="17" y="45.3" width="11" height="3.2" rx="1.6" fill="#38AD6D"/>
+</svg>

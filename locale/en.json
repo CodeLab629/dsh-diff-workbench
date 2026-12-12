@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Change workbench",
+    "description": "Per-round code change history for the current conversation, with git-style red/green diffs for C/C++/Qt and Python."
+  }
+}
